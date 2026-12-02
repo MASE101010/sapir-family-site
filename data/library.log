@@ -3,11 +3,11 @@ playlist tuli-series: 11 items (תולי האריה וחבריו הנהדרים)
 playlist songs: 12 items (שירים של משפחת ספיר)
 wrote /home/runner/work/sapir-family-site/sapir-family-site/data/playlists.json
 family:
-  videos: 347
+  videos: 348
   shorts: 17
 michael:
   videos: 289
-  shorts: 56
+  shorts: 57
 alin:
   videos: 168
   shorts: 25
@@ -19,11 +19,11 @@ elroei:
   shorts: 25
 sapirtv:
   videos: 79
-  shorts: 499
+  shorts: 500
 tuli:
   videos: 35
   shorts: 27
 titles without Hebrew: 0
 rss dates added: 3
 shorts playlist dates added: 0
-wrote 1817 videos -> /home/runner/work/sapir-family-site/sapir-family-site/data/library.json
+wrote 1820 videos -> /home/runner/work/sapir-family-site/sapir-family-site/data/library.json
