@@ -72,9 +72,11 @@ window.SAPIR = {
       play: "", playUrl: "games/race-kingdom/index.html", playReady: true, orientation: "portrait"
     },
     {
-      id: "nahesh", name: "נחש את המילה", kind: "מילים", tile: "tile-word", status: "live", icon: "abc", image: "",
+      id: "nahesh", name: "נחש את המילה", kind: "מילים", tile: "tile-word", status: "live", icon: "abc", image: "assets/img/games/nahesh-icon.png", banner: "assets/img/games/nahesh-banner.webp",
       blurb: "מנחשים מילה בעברית בשש ניסיונות ובונים את הרצף הכי ארוך. משחק לכל המשפחה, לכל גיל.",
-      play: "", playUrl: "games/nahesh/index.html", playReady: false, orientation: "portrait"
+      play: "https://play.google.com/store/apps/details?id=com.sapirproductions.nahesh",
+      appStore: "https://apps.apple.com/app/id6841690573",
+      playUrl: "games/nahesh/index.html", playReady: true, orientation: "portrait"
     },
     {
       id: "virus", name: "פלישת הוירוסים", kind: "חלליות", tile: "tile-virus", status: "live", icon: "rocket", image: "assets/img/games/virus.jpg",

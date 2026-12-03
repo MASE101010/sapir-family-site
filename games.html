@@ -107,6 +107,7 @@
         <div class="card-foot">
           ${g.playReady ? `<a class="btn btn-holo btn-sm" href="play.html?game=${g.id}">${I.play} לשחק עכשיו בדפדפן</a>` : `<span class="btn btn-ghost btn-sm" aria-disabled="true" style="opacity:.6;pointer-events:none">${I.play} בקרוב</span>`}
           ${g.play ? `<a class="btn btn-ink btn-sm" href="${g.play}" target="_blank" rel="noopener">${I.store} להורדה בגוגל פליי</a>` : ""}
+          ${g.appStore ? `<a class="btn btn-ink btn-sm" href="${g.appStore}" target="_blank" rel="noopener">${I.store} להורדה ב-App Store</a>` : ""}
         </div>
       </div>
     </article>`).join("");

@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#070a22">
 <meta property="og:type" content="website">
 <meta property="og:title" content="האפליקציות של משפחת ספיר">
-<meta property="og:description" content="מיני פייטר, האפליקציה של משפחת ספיר והשם שלי, להורדה בחינם.">
+<meta property="og:description" content="מיני פייטר, נחש את המילה, האפליקציה של משפחת ספיר והשם שלי, להורדה בחינם.">
 <meta property="og:image" content="https://sapirfamily.co.il/assets/img/apps/sapir-banner.webp">
 <link rel="icon" href="/assets/img/logo-small.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,7 +58,7 @@ h1 {
   border: 1px solid var(--line); box-shadow: 0 24px 60px -24px rgba(0,0,0,.8), 0 20px 60px -30px rgba(123,92,255,.55);
   opacity: 0; transform: translateY(18px); animation: rise .7s var(--ease) forwards;
 }
-.app:nth-child(2) { animation-delay: .12s; } .app:nth-child(3) { animation-delay: .24s; }
+.app:nth-child(2) { animation-delay: .12s; } .app:nth-child(3) { animation-delay: .24s; } .app:nth-child(4) { animation-delay: .36s; }
 @keyframes rise { to { opacity: 1; transform: none; } }
 .app::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; background: var(--holo);
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude;
@@ -69,6 +69,7 @@ h1 {
 .app:hover .banner img { transform: scale(1.04); }
 .rank { position: absolute; top: 12px; right: 12px; z-index: 2; padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 800;
   background: var(--lemon); color: #14123a; box-shadow: 0 6px 16px rgba(0,0,0,.35); }
+.rank.new { background: var(--magenta); color: #fff; }
 .body { display: flex; align-items: center; gap: 14px; padding: 16px 16px 18px; }
 .icon { width: 64px; height: 64px; border-radius: 16px; flex: none; box-shadow: 0 8px 20px rgba(0,0,0,.4); }
 .info { flex: 1; min-width: 0; }
@@ -115,6 +116,16 @@ footer a { color: var(--ink); text-decoration: none; border-bottom: 1px solid va
       <div class="body">
         <img class="icon" src="/assets/img/games/mini-fighter.jpg" alt="" width="64" height="64">
         <div class="info"><h2>מיני פייטר</h2><p>משחק מכות עם יותר מ-20 לוחמים, קרבות אונליין עם חברים</p></div>
+        <a class="get dl" href="#"></a>
+      </div>
+      <div class="stores"></div>
+    </li>
+    <li class="app" data-ios="https://apps.apple.com/app/id6841690573" data-android="https://play.google.com/store/apps/details?id=com.sapirproductions.nahesh">
+      <span class="rank new">חדש</span>
+      <a class="banner dl" href="#"><img src="/assets/img/games/nahesh-banner.webp" alt="נחש את המילה" width="1024" height="500" loading="lazy"></a>
+      <div class="body">
+        <img class="icon" src="/assets/img/games/nahesh-icon.png" alt="" width="64" height="64" loading="lazy">
+        <div class="info"><h2>נחש את המילה</h2><p>חמש אותיות, שישה ניסיונות. כמה מילים ברצף תצליחו לנחש?</p></div>
         <a class="get dl" href="#"></a>
       </div>
       <div class="stores"></div>
