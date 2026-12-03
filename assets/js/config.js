@@ -76,7 +76,7 @@ window.SAPIR = {
       blurb: "מנחשים מילה בעברית בשש ניסיונות ובונים את הרצף הכי ארוך. משחק לכל המשפחה, לכל גיל.",
       play: "https://play.google.com/store/apps/details?id=com.sapirproductions.nahesh",
       appStore: "https://apps.apple.com/app/id6841690573",
-      playUrl: "games/nahesh/index.html", playReady: true, orientation: "portrait"
+      playUrl: "", playReady: false, storeOnly: true, orientation: "portrait"
     },
     {
       id: "virus", name: "פלישת הוירוסים", kind: "חלליות", tile: "tile-virus", status: "live", icon: "rocket", image: "assets/img/games/virus.jpg",
