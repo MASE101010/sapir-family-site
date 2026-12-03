@@ -90,8 +90,8 @@
   </section>
 </main>
 
-<script src="assets/js/config.js?v=202611131913"></script>
-<script src="assets/js/site.js?v=202611131913"></script>
+<script src="assets/js/config.js?v=202612031330"></script>
+<script src="assets/js/site.js?v=202612031330"></script>
 <script>
   const NET = { instagram: "אינסטגרם", tiktok: "טיקטוק", youtube: "יוטיוב" };
   document.getElementById("social").innerHTML = window.SAPIR.social.map(s => `<a href="${s.url}" target="_blank" rel="noopener">${window.SAPIR_ICONS[s.id]}${s.label}</a>`).join("") + (window.SAPIR.socialAll || []).map(s => `<a href="${s.url}" target="_blank" rel="noopener" title="${s.who} ב${NET[s.net]}">${window.SAPIR_ICONS[s.net]}${s.who}</a>`).join("");
