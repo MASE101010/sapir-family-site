@@ -52,36 +52,36 @@ window.SAPIR = {
     { id: "PLEaiHPi_qoX0", key: "tuli-series", title: "תולי האריה וחבריו הנהדרים", kind: "series" },
     { id: "PLxwc9VGoFHq13HiTsDK_zbMCD1_BwLByZ", key: "songs", title: "השירים שלנו", kind: "songs" }
   ],
-  /* משחקים. playUrl = כתובת גרסת הדפדפן (חיצונית או תיקייה באתר: games/<id>/index.html).
-     playReady = האם גרסת הדפדפן כבר קיימת. image = תמונה/אייקון של המשחק (ריק = אריח צבעוני). */
+  /* משחקים: באתר רק הורדת האפליקציות (play = Google Play, appStore = App Store), בלי משחק בדפדפן.
+     משחק בלי אף חנות מוצג כ"בקרוב באפליקציה". image = תמונה/אייקון של המשחק. */
   games: [
     {
       id: "mini-fighter", name: "מיני פייטר", kind: "משחק לחימה", tile: "tile-fighter", status: "live", icon: "fist", image: "assets/img/games/mini-fighter.jpg", banner: "assets/img/games/mini-fighter-banner.jpg",
       blurb: "משחק לחימה 2.5D עם יותר מעשרים לוחמים, עשר זירות, מצב סיפור, קרבות אחד על אחד ומולטיפלייר אונליין. מיכאל, שירן, הילדים ותולי בתוך המשחק.",
       play: "https://play.google.com/store/apps/details?id=com.sapirproductions.minifighter",
-      playUrl: "https://minifighter.co.il/play/", playReady: true, orientation: "landscape"
+      appStore: "https://apps.apple.com/app/id6832263179", orientation: "landscape"
     },
     {
       id: "race-top", name: "המירוץ לפסגה", kind: "קפיצות עם תולי", tile: "tile-tower", status: "live", icon: "arrow-up", image: "assets/img/games/race-top.jpg",
       blurb: "קופצים כמה שיותר גבוה עם תולי וחבריו. פשוט ללמוד, קשה להפסיק. מי יגיע הכי גבוה במשפחה?",
-      play: "https://play.google.com/store/apps/details?id=com.base69af0e012f86163366dab407.app", playUrl: "https://tulijump.base44.app", playReady: true, orientation: "portrait"
+      play: "https://play.google.com/store/apps/details?id=com.base69af0e012f86163366dab407.app", orientation: "portrait"
     },
     {
       id: "race-kingdom", name: "המירוץ לממלכה", kind: "ריצה עם תולי", tile: "tile-run", status: "live", icon: "run", image: "assets/img/games/race-kingdom.jpg",
       blurb: "תולי בורח מהוירוס דרך הממלכה האבודה. רצים, קופצים, אוספים מטבעות ונזהרים מהמלכודות.",
-      play: "", playUrl: "games/race-kingdom/index.html", playReady: true, orientation: "portrait"
+      play: "", orientation: "portrait"
     },
     {
       id: "nahesh", name: "נחש את המילה", kind: "מילים", tile: "tile-word", status: "live", icon: "abc", image: "assets/img/games/nahesh-icon.png", banner: "assets/img/games/nahesh-banner.webp",
       blurb: "מנחשים מילה בעברית בשש ניסיונות ובונים את הרצף הכי ארוך. משחק לכל המשפחה, לכל גיל.",
       play: "https://play.google.com/store/apps/details?id=com.sapirproductions.nahesh",
       appStore: "https://apps.apple.com/app/id6841690573",
-      playUrl: "", playReady: false, storeOnly: true, orientation: "portrait"
+      orientation: "portrait"
     },
     {
       id: "virus", name: "פלישת הוירוסים", kind: "חלליות", tile: "tile-virus", status: "live", icon: "rocket", image: "assets/img/games/virus.jpg",
       blurb: "מאה שלבים בכל כוכבי הלכת, בוסים, נשקים מיוחדים, וחלליות של כל בני המשפחה. הוירוס הגדול מחכה בסוף.",
-      play: "", playUrl: "games/virus/index.html", playReady: true, orientation: "portrait"
+      play: "", orientation: "portrait"
     }
   ]
 };
