@@ -4,10 +4,10 @@ playlist songs: 12 items (שירים של משפחת ספיר)
 wrote /home/runner/work/sapir-family-site/sapir-family-site/data/playlists.json
 family:
   videos: 348
-  shorts: 17
+  shorts: 19
 michael:
   videos: 289
-  shorts: 58
+  shorts: 59
 alin:
   videos: 168
   shorts: 25
@@ -19,11 +19,11 @@ elroei:
   shorts: 25
 sapirtv:
   videos: 79
-  shorts: 501
+  shorts: 502
 tuli:
   videos: 35
-  shorts: 27
+  shorts: 28
 titles without Hebrew: 0
-rss dates added: 2
+rss dates added: 5
 shorts playlist dates added: 0
-wrote 1822 videos -> /home/runner/work/sapir-family-site/sapir-family-site/data/library.json
+wrote 1827 videos -> /home/runner/work/sapir-family-site/sapir-family-site/data/library.json
