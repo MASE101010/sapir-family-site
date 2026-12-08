@@ -79,9 +79,16 @@ window.SAPIR = {
       orientation: "portrait"
     },
     {
-      id: "virus", name: "פלישת הוירוסים", kind: "חלליות", tile: "tile-virus", status: "live", icon: "rocket", image: "assets/img/games/virus.jpg",
+      id: "virus", name: "פלישת הוירוסים", kind: "חלליות", tile: "tile-virus", status: "live", icon: "rocket", image: "assets/img/games/virus.jpg", banner: "assets/img/games/virus-banner.webp",
       blurb: "מאה שלבים בכל כוכבי הלכת, בוסים, נשקים מיוחדים, וחלליות של כל בני המשפחה. הוירוס הגדול מחכה בסוף.",
-      play: "", orientation: "portrait"
+      play: "https://play.google.com/store/apps/details?id=com.sapirproductions.virusinvasion",
+      appStore: "https://apps.apple.com/app/id6841899481", orientation: "portrait"
+    },
+    {
+      id: "tycoon", name: "טייקון ישראלי", kind: "משחק לוח", tile: "tile-word", status: "live", icon: "abc", image: "assets/img/games/tycoon-icon.png", banner: "assets/img/games/tycoon-banner.webp",
+      blurb: "משחק הנדל\"ן של ישראל: מטילים קוביות, קונים מקומות מהנגב ועד הגליל, בונים בתים ומלונות ומנצחים את החברים. אונליין, מול המחשב או על אותו מכשיר.",
+      play: "https://play.google.com/store/apps/details?id=com.sapirproductions.tycoon",
+      appStore: "https://apps.apple.com/app/id6841907170", orientation: "portrait"
     }
   ]
 };
