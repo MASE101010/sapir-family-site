@@ -165,7 +165,6 @@
     <div class="sgrid-head"><button class="sgrid-close" id="grid-close" aria-label="חזרה לנגן">✕</button><div><b>כל השורטס</b><small id="sgrid-count"></small></div><div class="sgrid-sort"><button class="on" data-sort="new">מהחדש לישן</button><button data-sort="views">הנצפים</button></div></div>
     <div class="sgrid-body" id="sgrid-body"></div>
   </div>
-  <button class="sound-tip" id="sound-tip" hidden><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>הפעלת קול</button>
 </main>
 <script>
   // טוען את ה-API של יוטיוב עם ניסיונות חוזרים (רשתות מסוימות מפילות את הניסיון הראשון)
@@ -293,7 +292,7 @@
   };
   const playCurrent = () => {
     const s = curSlot(); if (!s || !s.ready) return;
-    s.user = "";
+    s.user = ""; s.forced = false; updateMuteUi();
     try {
       const st = s.p.getPlayerState();
       if (sameVideo(s) && (st === 1 || st === 2 || st === 3)) { if (s.p.getCurrentTime() > 0.6) s.p.seekTo(0, true); if (muted) s.p.mute(); else s.p.unMute(); s.p.playVideo(); if (st === 1) { s.el.classList.add("playing"); s.el.classList.remove("loading"); } }
@@ -306,7 +305,10 @@
         if (s.index !== current || s.user === "pause") return;
         const st = s.p.getPlayerState();
         if (st === 1 || st === 3) return;
-        if (!muted && tries === 0) { muted = true; soundUnlocked = false; s.p.mute(); s.p.playVideo(); updateMuteUi(); check(1); return; }
+        // עדיין נטען: מחכים עוד קצת לפני שמחליטים שהקול נחסם
+        if (!muted && !s.forced && tries < 2 && (st === -1 || st === 5)) { check(tries + 1); return; }
+        // הדפדפן חסם קול רק לשורט הזה: מנגנים אותו בשקט, אבל ההעדפה (קול פועל) נשארת לכל הבאים, והקשה אחת מחזירה קול
+        if (!muted && !s.forced) { s.forced = true; s.p.mute(); s.p.playVideo(); updateMuteUi(); check(5); return; }
         s.el.classList.remove("loading"); const fl = s.el.querySelector(".flash"); fl.innerHTML = SVG.play; fl.classList.add("stay");
       } catch (e) {}
     }, 1600);
@@ -328,7 +330,7 @@
     const n = current + d; if (n < 0 || animating) return;
     animating = true; current = n; layout();
     const prev = slotFor(n - d); if (prev && prev.ready) { try { prev.p.pauseVideo(); } catch (e) {} }
-    const nxt = slotFor(n); if (nxt && nxt.ready && sameVideo(nxt)) { try { if (muted) nxt.p.mute(); else nxt.p.unMute(); nxt.p.playVideo(); } catch (e) {} } // מתחיל כבר בזמן האנימציה
+    const nxt = slotFor(n); if (nxt && nxt.ready) { try { nxt.forced = false; if (muted) nxt.p.mute(); else nxt.p.unMute(); if (sameVideo(nxt)) nxt.p.playVideo(); } catch (e) {} } // בתוך ההחלקה עצמה, כדי שהדפדפן יתיר קול; מתחיל כבר בזמן האנימציה
     setTimeout(() => { animating = false; activate(); }, 340);
   };
 
@@ -358,12 +360,12 @@
   }, true);
 
   /* ---- קול ---- */
-  const soundTip = document.getElementById("sound-tip");
-  const updateMuteUi = () => { feed.querySelectorAll(".b-mute").forEach(b => { b.innerHTML = muted ? SVG.muted : SVG.sound; b.setAttribute("aria-label", muted ? "הפעלת קול" : "השתקה"); }); soundTip.hidden = !muted; };
-  const setMuted = (m) => { muted = m; localStorage.setItem("sapir-shorts-sound", m ? "0" : "1"); const s = curSlot(); if (s && s.ready) { try { m ? s.p.mute() : s.p.unMute(); if (!m && s.user !== "pause") s.p.playVideo(); } catch (e) {} } updateMuteUi(); };
-  const unlock = () => { if (soundUnlocked) return; soundUnlocked = true; setMuted(false); };
+  // muted = ההעדפה של הצופה לכל השורטס (נשמרת). s.forced = שורט בודד שהדפדפן חסם בו קול ומתנגן בשקט עד ההקשה הבאה
+  const updateMuteUi = () => { slots.forEach(sl => { const b = sl.el && sl.el.querySelector(".b-mute"); if (!b) return; const off = muted || sl.forced; b.innerHTML = off ? SVG.muted : SVG.sound; b.setAttribute("aria-label", off ? "הפעלת קול" : "השתקה"); }); };
+  const setMuted = (m) => { muted = m; localStorage.setItem("sapir-shorts-sound", m ? "0" : "1"); const s = curSlot(); if (s && s.ready) { try { s.forced = false; m ? s.p.mute() : s.p.unMute(); if (!m && s.user !== "pause") s.p.playVideo(); } catch (e) {} } updateMuteUi(); };
+  const resumeSound = () => { const s = curSlot(); if (!muted && s && s.ready && s.forced) { try { s.forced = false; s.p.unMute(); if (s.user !== "pause") s.p.playVideo(); } catch (e) {} updateMuteUi(); } };
+  const unlock = () => { if (!soundUnlocked) { soundUnlocked = true; setMuted(false); } else resumeSound(); };
   updateMuteUi();
-  soundTip.addEventListener("click", unlock);
 
   /* ---- מגע וגרירה: החלקה מזיזה את הערימה עם האצבע, שחרור קובע לאן ---- */
   let drag = null, lastTap = 0, pendingTap = 0;
@@ -425,7 +427,7 @@
   feed.addEventListener("click", (e) => {
     const el = e.target.closest(".slot"); if (!el) return;
     const s = slots[+el.dataset.k];
-    if (e.target.closest(".b-mute")) { soundUnlocked = true; setMuted(!muted); return; }
+    if (e.target.closest(".b-mute")) { soundUnlocked = true; if (!muted && curSlot() && curSlot().forced) resumeSound(); else setMuted(!muted); return; }
     if (e.target.closest(".b-share")) { share(s); }
   });
   const toast = (t) => { const d = document.createElement("div"); d.className = "toast"; d.textContent = t; document.body.append(d); setTimeout(() => d.remove(), 1800); };
