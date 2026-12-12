@@ -5,6 +5,10 @@ export const LINKS = {
     title: "קסם של פסטיבל, ראשון לציון: כרטיסים",
     url: "https://www.eventim.co.il/artist/%D7%A7%D7%A1%D7%9D%D7%A9%D7%9C%D7%A4%D7%A1%D7%98%D7%99%D7%91%D7%9C/?cityname=%D7%A8%D7%90%D7%A9%D7%95%D7%9F%20%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
   },
+  q: {
+    title: "מדבקות QR: דף כל הקישורים",
+    url: "https://sapirfamily.co.il/links/",
+  },
 };
 
 const BOT = /bot|crawl|spider|preview|facebookexternalhit|WhatsApp|TelegramBot|Slack|Discord|Twitterbot|LinkedIn|Google-|curl|wget|python|headless/i;
@@ -30,6 +34,7 @@ export function go(name) {
       waitUntil(Promise.all([bump(kv, `go:${name}:total`), bump(kv, `go:${name}:d:${d}`), bump(kv, `go:${name}:s:${src}`)]).catch(() => {}));
     }
     const dest = new URL(link.url);
+    if (dest.hostname === "sapirfamily.co.il") { dest.searchParams.set("s", name === "q" ? "qr" : src); return new Response(null, { status: 302, headers: { location: dest.toString(), "cache-control": "no-store", "x-robots-tag": "noindex" } }); }
     dest.searchParams.set("utm_source", "sapirfamily");
     dest.searchParams.set("utm_medium", src);
     dest.searchParams.set("utm_campaign", name);
