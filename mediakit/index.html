@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>מדיה קיט | משפחת ספיר</title>
+<meta name="description" content="המדיה קיט של משפחת ספיר: עוקבים, צפיות, קהל, תוכן ופעילות.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#070a22">
+<meta property="og:type" content="website">
+<meta property="og:title" content="מדיה קיט | משפחת ספיר">
+<meta property="og:description" content="המשפחה האהובה ביותר ברשת, עם מיליוני צפיות בחודש.">
+<meta property="og:image" content="https://sapirfamily.co.il/mediakit/media/family-field.webp">
+<link rel="icon" href="/assets/img/logo-small.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/SapirPop.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face { font-family: "SapirPop"; src: url("/assets/fonts/SapirPop.ttf") format("truetype"); font-display: swap; }
+:root {
+  --bg: #070a22; --ink: #f6f5ff; --soft: #b9b7e6; --line: rgba(255,255,255,.13); --card: rgba(255,255,255,.06);
+  --cyan: #28d7ff; --violet: #7b5cff; --magenta: #ff4fd1; --lemon: #ffe14d;
+  --holo: linear-gradient(115deg, #28d7ff 0%, #7b5cff 28%, #ff4fd1 52%, #ffe14d 76%, #28d7ff 100%);
+  --ease: cubic-bezier(.22,1,.36,1);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; overflow-x: clip; }
+body { font-family: "Heebo", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6;
+  background-image: radial-gradient(1000px 600px at 90% -10%, rgba(123,92,255,.4), transparent 60%), radial-gradient(800px 600px at -10% 45%, rgba(255,79,209,.18), transparent 60%); }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+.pop { font-family: "SapirPop", "Heebo", sans-serif; font-weight: 400; }
+.holo { background: var(--holo); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: holo 7s linear infinite; }
+@keyframes holo { to { background-position: -200% 0; } }
+
+.hero { padding: max(28px, env(safe-area-inset-top)) 0 10px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 26px; align-items: center; }
+.hero .logo { width: min(220px, 52vw); height: auto; filter: drop-shadow(0 14px 34px rgba(123,92,255,.6)); }
+.kicker { display: inline-block; margin-top: 14px; padding: 6px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--soft); font-size: 14px; font-weight: 500; }
+.hero h1 { font-size: clamp(42px, 8vw, 80px); line-height: 1; margin: 12px 0 10px; }
+.hero .lead { font-size: clamp(18px, 2.6vw, 22px); color: #e6e4fb; margin: 0; font-weight: 500; }
+.hero-photo { position: relative; }
+.hero-photo::before { content: ""; position: absolute; inset: 8% 6% 0; border-radius: 50%; background: radial-gradient(circle, rgba(123,92,255,.55), rgba(255,79,209,.15) 55%, transparent 70%); filter: blur(10px); }
+.hero-photo img { position: relative; width: 100%; height: auto; -webkit-mask: linear-gradient(#000 82%, transparent); mask: linear-gradient(#000 82%, transparent); }
+
+section { padding: 46px 0 0; }
+h2 { font-size: clamp(30px, 5.5vw, 48px); line-height: 1.05; margin: 0 0 18px; }
+.sub { color: var(--soft); margin: -10px 0 18px; font-size: 16px; }
+.card { padding: 20px; border-radius: 24px; background: linear-gradient(180deg, rgba(255,255,255,.09), rgba(255,255,255,.03)); border: 1px solid var(--line); }
+
+.nums { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.num { text-align: center; padding: 18px 8px; border-radius: 22px; background: var(--card); border: 1px solid var(--line); }
+.num .ic { width: 40px; height: 40px; margin: 0 auto 8px; border-radius: 12px; display: grid; place-items: center; }
+.num .ic svg { width: 22px; height: 22px; fill: #fff; }
+.num b { display: block; font-size: clamp(26px, 4vw, 36px); line-height: 1.1; direction: ltr; }
+.num span { color: var(--soft); font-size: 14px; font-weight: 600; }
+.big { margin-top: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.big .card { display: flex; align-items: center; gap: 16px; background: linear-gradient(135deg, rgba(123,92,255,.3), rgba(255,79,209,.18)); }
+.big b { font-size: clamp(34px, 6vw, 52px); line-height: 1; direction: ltr; }
+.big span { font-size: 17px; font-weight: 600; color: #ecebff; }
+
+.about { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: stretch; }
+.about p { margin: 0 0 10px; font-size: 18px; color: #e6e4fb; }
+.photo { border-radius: 24px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 24px 60px -24px rgba(0,0,0,.9); }
+.photo img { width: 100%; height: 100%; object-fit: cover; }
+.quote { font-size: clamp(19px, 2.8vw, 24px); font-weight: 800; margin: 0 0 12px; }
+
+.acts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.acts h3 { margin: 0 0 10px; font-size: 20px; display: flex; align-items: center; gap: 8px; }
+.acts ul { margin: 0; padding: 0 18px 0 0; }
+.acts li { margin: 0 0 8px; color: #e6e4fb; }
+.acts li b { color: var(--lemon); }
+
+.values { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.val { padding: 16px 14px; border-radius: 20px; background: var(--card); border: 1px solid var(--line); }
+.val .e { font-size: 26px; }
+.val b { display: block; margin-top: 6px; font-size: 16.5px; line-height: 1.35; }
+
+.stories .row { display: grid; grid-template-columns: 120px 1fr 92px; align-items: center; gap: 12px; margin: 0 0 14px; }
+.stories .who { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+.stories .who img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; background: #222; }
+.bar { position: relative; height: 16px; border-radius: 999px; background: rgba(255,255,255,.08); overflow: hidden; }
+.bar i { position: absolute; top: 0; bottom: 0; right: var(--a); width: var(--w); border-radius: 999px; background: var(--holo); }
+.stories .v { font-weight: 800; direction: ltr; text-align: left; }
+
+.aud { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.aud .card { padding: 16px; }
+.aud b { display: block; font-size: 17px; margin-bottom: 4px; }
+.aud span { color: #e6e4fb; font-size: 15.5px; line-height: 1.45; display: block; }
+.aud em { display: block; font-style: normal; font-weight: 800; color: var(--lemon); font-size: 20px; margin-top: 6px; direction: ltr; text-align: right; }
+.unique { margin-top: 14px; text-align: center; font-size: clamp(18px, 2.6vw, 22px); font-weight: 700; padding: 18px; border-radius: 22px; background: linear-gradient(90deg, rgba(40,215,255,.16), rgba(255,79,209,.16)); border: 1px solid var(--line); }
+
+.chs { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.ch { text-align: center; padding: 16px 10px; border-radius: 22px; background: var(--card); border: 1px solid var(--line); text-decoration: none; transition: transform .2s var(--ease); }
+.ch:hover { transform: translateY(-3px); }
+.ch img { width: 70px; height: 70px; border-radius: 50%; margin: 0 auto 8px; object-fit: cover; background: #222; border: 3px solid rgba(255,255,255,.15); }
+.ch b { display: block; font-size: 15.5px; }
+.ch span { color: var(--soft); font-size: 14px; }
+
+.showlink { display: flex; align-items: center; gap: 18px; text-decoration: none; }
+.showlink img { width: 120px; height: 120px; border-radius: 20px; object-fit: cover; flex: none; }
+.showlink b { display: block; font-size: 22px; }
+.showlink span { color: #e6e4fb; }
+.showlink .go { margin-inline-start: auto; font-weight: 800; white-space: nowrap; padding: 10px 18px; border-radius: 999px; background: var(--holo); color: #14123a; }
+
+.book { margin: 50px 0 40px; padding: 34px 22px; border-radius: 30px; text-align: center; background: linear-gradient(135deg, rgba(123,92,255,.35), rgba(255,79,209,.22)); border: 1px solid rgba(255,255,255,.2); }
+.book h2 { margin-bottom: 8px; }
+.book p { margin: 0 auto 20px; max-width: 560px; color: #ecebff; font-size: 18px; }
+.btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 999px; font-weight: 800; font-size: 17px; text-decoration: none; transition: transform .2s var(--ease); }
+.btn:hover { transform: translateY(-2px); }
+.btn svg { width: 22px; height: 22px; fill: currentColor; }
+.btn.wa { background: #25d366; color: #06301a; }
+.btn.ghost { background: rgba(255,255,255,.12); color: #fff; border: 1px solid rgba(255,255,255,.3); }
+footer { text-align: center; color: var(--soft); font-size: 14px; padding: 0 0 max(30px, env(safe-area-inset-bottom)); }
+footer a { text-decoration: none; border-bottom: 1px solid var(--line); }
+
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+.reveal.in { opacity: 1; transform: none; }
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; text-align: center; }
+  .hero .logo { margin: 0 auto; }
+  .hero-photo { max-width: 460px; margin: 0 auto; }
+  .nums { grid-template-columns: repeat(3, 1fr); }
+  .about, .acts { grid-template-columns: 1fr; }
+  .values, .aud, .chs { grid-template-columns: 1fr 1fr; }
+  .big { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .nums { grid-template-columns: 1fr 1fr; }
+  .stories .row { grid-template-columns: 96px 1fr 74px; gap: 8px; }
+  .stories .who { font-size: 14px; }
+  .stories .who img { width: 30px; height: 30px; }
+  .showlink { flex-wrap: wrap; justify-content: center; text-align: center; }
+  .showlink .go { margin: 0 auto; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+<header class="wrap hero">
+  <div>
+    <img class="logo" src="/assets/img/logo.webp" alt="משפחת ספיר" width="1600" height="853">
+    <span class="kicker">מדיה קיט</span>
+    <h1 class="pop holo">משפחת ספיר</h1>
+    <p class="lead">המשפחה האהובה ביותר ברשת, עם מיליוני צפיות בחודש, כובשת בסערה את כל הבתים בישראל.</p>
+  </div>
+  <div class="hero-photo"><img src="/show/media/michael-shiran.webp" alt="מיכאל ושירן ספיר" width="1300" height="1150"></div>
+</header>
+
+<main class="wrap">
+  <section class="reveal">
+    <h2 class="pop">כמות עוקבים בכל הרשתות</h2>
+    <div class="nums">
+      <div class="num"><div class="ic" style="background:#ff0033"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6z"/></svg></div><b class="pop">1.9M</b><span>יוטיוב</span></div>
+      <div class="num"><div class="ic" style="background:#000;border:1px solid #333"><svg viewBox="0 0 24 24"><path d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.2V2h-3.4v13.7a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.4a6.3 6.3 0 1 0 5.4 6.3V8.8a8.2 8.2 0 0 0 4.8 1.5V6.9l-1-.2z"/></svg></div><b class="pop">415K</b><span>טיקטוק</span></div>
+      <div class="num"><div class="ic" style="background:linear-gradient(45deg,#f9a825,#e91e63,#7b1fa2)"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.2.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></div><b class="pop">283K</b><span>אינסטגרם</span></div>
+      <div class="num"><div class="ic" style="background:#1877f2"><svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4h-3V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></div><b class="pop">60K</b><span>פייסבוק</span></div>
+      <div class="num"><div class="ic" style="background:#25d366"><svg viewBox="0 0 24 24"><path d="M12 .5A11.4 11.4 0 0 0 2.2 17.7L.5 23.5l6-1.6A11.4 11.4 0 1 0 12 .5zm0 20.8a9.4 9.4 0 0 1-4.8-1.3l-.3-.2-3.6.9 1-3.5-.2-.4A9.4 9.4 0 1 1 12 21.3z"/></svg></div><b class="pop">20K</b><span>ערוץ וואטסאפ</span></div>
+    </div>
+    <div class="big">
+      <div class="card"><b class="pop">10M+</b><span>צפיות חודשיות בכל הפלטפורמות</span></div>
+      <div class="card"><b class="pop">200+</b><span>הצגות על הבמה בכיכובם</span></div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="about">
+      <div class="card">
+        <h2 class="pop">בקצרה</h2>
+        <p class="quote">משפחת ספיר היא המשפחה הגדולה ביותר ברשתות החברתיות, עם נתוני צפייה גדולים וחשיפה רחבה בכל הפלטפורמות.</p>
+        <p>מיכאל, שירן, אלין, אלרועי ואלאור הספיקו לכבוש כל פסגה אפשרית בזמן קצר מאוד: ברשת, על הבמה ובטלוויזיה.</p>
+      </div>
+      <div class="photo"><img src="media/family-field.webp" alt="משפחת ספיר" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2 class="pop">פעילות אחרונה</h2>
+    <div class="acts">
+      <div class="card"><h3>📱 ברשת</h3><ul><li>קמפיינים לחברות הגדולות ביותר, עם נתוני צפייה והמרות מטורפים.</li><li>מעל <b>10M</b> צפיות חודשיות בכל הפלטפורמות.</li></ul></div>
+      <div class="card"><h3>🎭 על הבמה</h3><ul><li>הצגת חנוכה בכיכובם, מעל <b>80</b> הצגות.</li><li>הצגה רצה בכיכובם, מעל <b>120</b> הצגות.</li><li>כוכבי מותק של פסטיגל <b>2024</b>.</li></ul></div>
+      <div class="card"><h3>📺 בטלוויזיה</h3><ul><li>סדרה המבוססת על המשפחה, "המשפחה שלנו", עם מיליוני צפיות ושידורים נרחבים.</li><li>כוכבי "ערוץ הכוכבים".</li></ul></div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2 class="pop">על התוכן</h2>
+    <p class="sub">לאורך השנים משפחת ספיר העבירה בכל הרשתות שלה מסרים חשובים ביותר, למטרות חשובות, כמו:</p>
+    <div class="values">
+      <div class="val"><div class="e">🛡️</div><b>קמפיין נגד חרמות ואלימות מילולית ברשת</b></div>
+      <div class="val"><div class="e">🤝</div><b>קמפיין נגד חרמות</b></div>
+      <div class="val"><div class="e">👨‍👩‍👧‍👦</div><b>קמפיין לחיזוק התא המשפחתי, כיבוד אב ואם וקבלת האחר</b></div>
+      <div class="val"><div class="e">🌈</div><b>שיר מיוחד על קבלת השונה מאיתנו</b></div>
+      <div class="val"><div class="e">🎵</div><b>שיר נגד חרמות</b></div>
+    </div>
+  </section>
+
+  <section class="reveal stories">
+    <h2 class="pop">נתונים: צפיות בסטורי</h2>
+    <div class="card">
+      <div class="row"><div class="who"><img src="/assets/img/ch/michael.png" alt="">מיכאל</div><div class="bar"><i style="--a:70%;--w:30%"></i></div><div class="v pop">14-20K</div></div>
+      <div class="row"><div class="who"><img src="/assets/img/ch/shiran.png" alt="">שירן</div><div class="bar"><i style="--a:40%;--w:40%"></i></div><div class="v pop">8-16K</div></div>
+      <div class="row"><div class="who"><img src="/assets/img/ch/alin.png" alt="">אלין</div><div class="bar"><i style="--a:30%;--w:10%"></i></div><div class="v pop">6-8K</div></div>
+      <div class="row"><div class="who"><img src="https://yt3.googleusercontent.com/ZhOmohxgYmPPuAE5nHn8u3bCfAIGrPIfnSZzcEY0e8UGgu2DvHbQ6d0rTAR0ZYDrAlzI9e_5k84=s88-c-k-c0x00ffffff-no-rj" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/assets/img/ch/elroei.png'" alt="">אלרועי</div><div class="bar"><i style="--a:15%;--w:15%"></i></div><div class="v pop">3-6K</div></div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2 class="pop">פילוח קהל</h2>
+    <div class="aud">
+      <div class="card"><b>יוטיוב</b><span>ילדים ונוער צעיר</span><em>3-12</em></div>
+      <div class="card"><b>ערוץ וואטסאפ</b><span>ילדים</span><em>8-12</em></div>
+      <div class="card"><b>טיקטוק</b><span>כל המשפחה, תכנים מותאמים לבוגרים ולנוער</span></div>
+      <div class="card"><b>אינסטגרם</b><span>הורים ונוער</span></div>
+      <div class="card"><b>פייסבוק</b><span>הורים וזוגות צעירים</span></div>
+    </div>
+    <div class="unique">הייחודיות של משפחת ספיר: גם ההורים נהנים, ביחד עם הילדים.</div>
+  </section>
+
+  <section class="reveal">
+    <h2 class="pop">הערוצים שלנו ביוטיוב</h2>
+    <div class="chs">
+      <a class="ch" href="https://www.youtube.com/@MichaelSapir"><img src="/assets/img/ch/michael.png" alt=""><b>מיכאל ספיר</b><span>416K מנויים</span></a>
+      <a class="ch" href="https://www.youtube.com/@AlinSapir"><img src="/assets/img/ch/alin.png" alt=""><b>אלין ספיר</b><span>317K מנויים</span></a>
+      <a class="ch" href="https://www.youtube.com/@ShiranSapir"><img src="/assets/img/ch/shiran.png" alt=""><b>שירן ספיר</b><span>239K מנויים</span></a>
+      <a class="ch" href="https://www.youtube.com/@SapirShorts"><img src="/assets/img/ch/sapirtv.png" alt=""><b>Sapir TV</b><span>164K מנויים</span></a>
+      <a class="ch" href="https://www.youtube.com/@ElroeySapir"><img src="https://yt3.googleusercontent.com/ZhOmohxgYmPPuAE5nHn8u3bCfAIGrPIfnSZzcEY0e8UGgu2DvHbQ6d0rTAR0ZYDrAlzI9e_5k84=s176-c-k-c0x00ffffff-no-rj" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/assets/img/ch/elroei.png'" alt=""><b>אלרועי ספיר</b><span>139K מנויים</span></a>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <a class="card showlink" href="/show/">
+      <img src="media/michael-shiran-poster.webp" alt="">
+      <div><b>גם מופעים חיים</b><span>הממלכה של משפחת ספיר, ותולי האריה וחבריו הנהדרים: מופעים לכל המשפחה.</span></div>
+      <span class="go">לפרטי המופעים</span>
+    </a>
+  </section>
+
+  <section class="book reveal">
+    <h2 class="pop">בואו נעבוד ביחד</h2>
+    <p>לקמפיינים, שיתופי פעולה ומופעים, דברו איתנו.</p>
+    <div class="btns">
+      <a class="btn wa" href="https://wa.me/972533384144?text=%D7%94%D7%99%D7%99%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%9E%D7%93%D7%99%D7%94%20%D7%A7%D7%99%D7%98%20%D7%A9%D7%9C%20%D7%9E%D7%A9%D7%A4%D7%97%D7%AA%20%D7%A1%D7%A4%D7%99%D7%A8"><svg viewBox="0 0 24 24"><path d="M12 .5A11.4 11.4 0 0 0 2.2 17.7L.5 23.5l6-1.6A11.4 11.4 0 1 0 12 .5zm0 20.8a9.4 9.4 0 0 1-4.8-1.3l-.3-.2-3.6.9 1-3.5-.2-.4A9.4 9.4 0 1 1 12 21.3z"/></svg>וואטסאפ</a>
+      <a class="btn ghost" href="tel:0533384144">053-338-4144</a>
+      <a class="btn ghost" href="mailto:social@sapirfamily.co.il?subject=%D7%A9%D7%99%D7%AA%D7%95%D7%A3%20%D7%A4%D7%A2%D7%95%D7%9C%D7%94">social@sapirfamily.co.il</a>
+    </div>
+  </section>
+</main>
+<footer><a href="/">משפחת ספיר</a> · ספיר הפקות בע"מ</footer>
+<script>
+(function () {
+  var els = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window)) { els.forEach(function (e) { e.classList.add("in"); }); return; }
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }); }, { rootMargin: "0px 0px -8% 0px" });
+  els.forEach(function (e) { io.observe(e); });
+})();
+</script>
+</body>
+</html>
