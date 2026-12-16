@@ -6,11 +6,11 @@ family:
   videos: 348
   shorts: 20
 michael:
-  videos: 289
-  shorts: 65
+  videos: 290
+  shorts: 66
 alin:
   videos: 169
-  shorts: 26
+  shorts: 27
 shiran:
   videos: 82
   shorts: 76
@@ -19,11 +19,11 @@ elroei:
   shorts: 25
 sapirtv:
   videos: 78
-  shorts: 505
+  shorts: 506
 tuli:
   videos: 37
-  shorts: 28
+  shorts: 30
 titles without Hebrew: 0
-rss dates added: 3
+rss dates added: 6
 shorts playlist dates added: 0
-wrote 1841 videos -> /home/runner/work/sapir-family-site/sapir-family-site/data/library.json
+wrote 1847 videos -> /home/runner/work/sapir-family-site/sapir-family-site/data/library.json
