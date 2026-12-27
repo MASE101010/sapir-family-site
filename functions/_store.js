@@ -8,6 +8,8 @@ export const APPS = {
     ios: "6841907170", android: "com.sapirproductions.tycoon", image: "/assets/img/games/tycoon-banner.webp", icon: "/assets/img/games/tycoon-icon.png" },
   virus: { title: "פלישת הוירוסים", text: "מאה שלבים בכל מערכת השמש, בוסים, נשקים מיוחדים וחלליות של כל המשפחה. להורדה בחינם.",
     ios: "6841899481", android: "com.sapirproductions.virusinvasion", image: "/assets/img/games/virus-banner.webp", icon: "/assets/img/games/virus-icon.png" },
+  soundboard: { title: "SoundBoard: מנהלי הצגה ומופעים", text: "לוח סאונד למופעים חיים: שירים, קיואים ואפקטים בלחיצה אחת. להורדה בחינם.",
+    ios: "6851725534", android: "com.soundboardforartists.app", image: "/assets/img/apps/soundboard-banner.webp", icon: "/assets/img/apps/soundboard-icon.png" },
   nahesh: { title: "נחש את המילה", text: "חמש אותיות, שישה ניסיונות. כמה מילים ברצף תצליחו לנחש? להורדה בחינם.",
     ios: "6841690573", android: "com.sapirproductions.nahesh", image: "/assets/img/games/nahesh-banner.webp", icon: "/assets/img/games/nahesh-icon.png", page: true },
 };
