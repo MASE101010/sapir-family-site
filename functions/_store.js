@@ -10,6 +10,8 @@ export const APPS = {
     ios: "6841899481", android: "com.sapirproductions.virusinvasion", image: "/assets/img/games/virus-banner.webp", icon: "/assets/img/games/virus-icon.png" },
   soundboard: { title: "SoundBoard: מנהלי הצגה ומופעים", text: "לוח סאונד למופעים חיים: שירים, קיואים ואפקטים בלחיצה אחת. להורדה בחינם.",
     ios: "6851725534", android: "com.soundboardforartists.app", image: "/assets/img/apps/soundboard-banner.webp", icon: "/assets/img/apps/soundboard-icon.png" },
+  tzmarmoret: { title: "צמרמורת", text: "פורמים כדורי צמר, ממיינים לפי צבע ונרגעים. פאזל תלת ממדי עם אתגר חדש בכל יום. להורדה בחינם.",
+    ios: "6852046864", android: "com.sapirproductions.tzmarmoret", image: "/assets/img/games/tzmarmoret-banner.webp", icon: "/assets/img/games/tzmarmoret-icon.png" },
   nahesh: { title: "נחש את המילה", text: "חמש אותיות, שישה ניסיונות. כמה מילים ברצף תצליחו לנחש? להורדה בחינם.",
     ios: "6841690573", android: "com.sapirproductions.nahesh", image: "/assets/img/games/nahesh-banner.webp", icon: "/assets/img/games/nahesh-icon.png", page: true },
 };
