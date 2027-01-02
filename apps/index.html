@@ -36,29 +36,30 @@ body {
     radial-gradient(800px 600px at 100% 100%, rgba(40,215,255,.18), transparent 60%);
   background-attachment: fixed;
 }
-.wrap { max-width: 640px; margin: 0 auto; padding: max(28px, env(safe-area-inset-top)) 16px 48px; }
+.wrap { max-width: 980px; margin: 0 auto; padding: max(16px, env(safe-area-inset-top)) 12px 40px; }
 header { text-align: center; }
-.logo { width: min(260px, 64vw); height: auto; filter: drop-shadow(0 12px 30px rgba(123,92,255,.55)); animation: float 5s ease-in-out infinite; }
+.logo { width: min(170px, 42vw); height: auto; filter: drop-shadow(0 12px 30px rgba(123,92,255,.55)); animation: float 5s ease-in-out infinite; }
 @keyframes float { 50% { transform: translateY(-6px) rotate(-1deg); } }
 h1 {
-  font-family: "SapirPop", "Heebo", sans-serif; font-weight: 400; font-size: clamp(34px, 9vw, 52px); line-height: 1.05;
-  margin: 10px 0 6px; background: var(--holo); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text;
+  font-family: "SapirPop", "Heebo", sans-serif; font-weight: 400; font-size: clamp(28px, 7.5vw, 44px); line-height: 1.05;
+  margin: 4px 0 4px; background: var(--holo); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text;
   color: transparent; animation: holo 6s linear infinite;
 }
 @keyframes holo { to { background-position: -200% 0; } }
-.sub { margin: 0 auto; color: var(--ink-soft); font-size: 17px; max-width: 30em; }
-.device { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; padding: 6px 14px; border-radius: 999px;
+.sub { margin: 0 auto; color: var(--ink-soft); font-size: 15px; max-width: 30em; }
+.device { display: inline-flex; align-items: center; gap: 8px; margin-top: 10px; padding: 5px 12px; border-radius: 999px;
   background: var(--glass); border: 1px solid var(--line); font-size: 14px; color: var(--ink-soft); }
 .device[hidden] { display: none; }
 .device b { color: var(--ink); font-weight: 600; }
 
-.apps { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 22px; }
+.apps { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+@media (min-width: 760px) { .apps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } }
 .app {
-  position: relative; border-radius: 26px; overflow: hidden; background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.03));
+  position: relative; border-radius: 18px; display: flex; flex-direction: column; overflow: hidden; background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.03));
   border: 1px solid var(--line); box-shadow: 0 24px 60px -24px rgba(0,0,0,.8), 0 20px 60px -30px rgba(123,92,255,.55);
   opacity: 0; transform: translateY(18px); animation: rise .7s var(--ease) forwards;
 }
-.app:nth-child(2) { animation-delay: .12s; } .app:nth-child(3) { animation-delay: .24s; } .app:nth-child(4) { animation-delay: .36s; } .app:nth-child(5) { animation-delay: .48s; } .app:nth-child(6) { animation-delay: .6s; }
+.app:nth-child(2) { animation-delay: .12s; } .app:nth-child(3) { animation-delay: .24s; } .app:nth-child(4) { animation-delay: .36s; } .app:nth-child(5) { animation-delay: .48s; } .app:nth-child(6) { animation-delay: .6s; } .app:nth-child(n+7) { animation-delay: .7s; }
 @keyframes rise { to { opacity: 1; transform: none; } }
 .app::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; background: var(--holo);
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude;
@@ -67,35 +68,37 @@ h1 {
 .banner { display: block; aspect-ratio: 1024 / 500; overflow: hidden; }
 .banner img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s var(--ease); }
 .app:hover .banner img { transform: scale(1.04); }
-.rank { position: absolute; top: 12px; right: 12px; z-index: 2; padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 800;
+.rank { position: absolute; top: 6px; left: 6px; z-index: 2; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 800;
   background: var(--lemon); color: #14123a; box-shadow: 0 6px 16px rgba(0,0,0,.35); }
 .rank.new { background: var(--magenta); color: #fff; }
-.body { display: flex; align-items: center; gap: 14px; padding: 16px 16px 18px; }
-.icon { width: 64px; height: 64px; border-radius: 16px; flex: none; box-shadow: 0 8px 20px rgba(0,0,0,.4); }
+.body { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 6px 8px; padding: 8px 9px 9px; flex: 1; align-content: start; }
+.icon { width: 34px; height: 34px; border-radius: 9px; flex: none; box-shadow: 0 8px 20px rgba(0,0,0,.4); }
 .info { flex: 1; min-width: 0; }
-.info h2 { font-family: "SapirPop", "Heebo", sans-serif; font-weight: 400; font-size: 26px; margin: 0; line-height: 1.1; }
-.info p { margin: 4px 0 0; color: var(--ink-soft); font-size: 15px; line-height: 1.35; }
+.info h2 { font-family: "SapirPop", "Heebo", sans-serif; font-weight: 400; font-size: 17px; margin: 0; line-height: 1.1; }
+.info p { margin: 2px 0 0; color: var(--ink-soft); font-size: 12px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .get {
-  flex: none; display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px; text-decoration: none;
-  font-weight: 800; font-size: 17px; color: #14123a; background: var(--holo); background-size: 200% 100%;
+  flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 8px 10px; border-radius: 999px; text-decoration: none; grid-column: 1 / -1; justify-content: center; margin-top: 2px;
+  font-weight: 800; font-size: 14px; color: #14123a; background: var(--holo); background-size: 200% 100%;
   box-shadow: 0 10px 24px -8px rgba(255,79,209,.7); transition: transform .2s var(--ease), background-position .6s;
 }
 .get:hover { background-position: 100% 0; transform: translateY(-2px); }
 .get:active { transform: scale(.96); }
-.get svg { width: 20px; height: 20px; fill: currentColor; }
-.stores { display: none; gap: 10px; padding: 0 16px 18px; }
-.stores a { flex: 1; display: inline-flex; justify-content: center; align-items: center; gap: 8px; padding: 11px 12px; border-radius: 14px;
+.get svg { width: 17px; height: 17px; fill: currentColor; }
+.stores { display: none; gap: 6px; padding: 0 9px 10px; flex-direction: column; }
+.stores a { display: inline-flex; justify-content: center; align-items: center; gap: 6px; padding: 7px 8px; border-radius: 12px;
   text-decoration: none; color: var(--ink); background: rgba(0,0,0,.35); border: 1px solid var(--line-2, rgba(255,255,255,.22));
-  font-weight: 600; font-size: 15px; transition: background .2s; }
+  font-weight: 600; font-size: 13px; transition: background .2s; }
 .stores a:hover { background: rgba(255,255,255,.1); }
 .stores svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
 body.desktop .stores { display: flex; }
 body.desktop .get { display: none; }
 footer { margin-top: 34px; text-align: center; color: var(--ink-soft); font-size: 14px; }
 footer a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
-@media (max-width: 420px) {
-  .body { flex-wrap: wrap; }
-  .get { width: 100%; justify-content: center; padding: 14px; }
+@media (min-width: 760px) {
+  .icon { width: 44px; height: 44px; border-radius: 11px; }
+  .info h2 { font-size: 20px; }
+  .info p { font-size: 13px; }
+  .body { padding: 10px 12px 12px; gap: 8px 10px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } .app { opacity: 1; transform: none; } }
 </style>
@@ -129,22 +132,22 @@ footer a { color: var(--ink); text-decoration: none; border-bottom: 1px solid va
       </div>
       <div class="stores"></div>
     </li>
-    <li class="app" data-ios="https://apps.apple.com/app/id6852046864" data-android="https://play.google.com/store/apps/details?id=com.sapirproductions.tzmarmoret">
-      <span class="rank new">חדש</span>
-      <a class="banner dl" href="#"><img src="/assets/img/games/tzmarmoret-banner.webp" alt="צמרמורת" width="1024" height="500" loading="lazy"></a>
-      <div class="body">
-        <img class="icon" src="/assets/img/games/tzmarmoret-icon.png" alt="" width="64" height="64" loading="lazy">
-        <div class="info"><h2>צמרמורת</h2><p>פורמים כדורי צמר, ממיינים לפי צבע ונרגעים. פאזל תלת ממדי עם אתגר חדש בכל יום</p></div>
-        <a class="get dl" href="#"></a>
-      </div>
-      <div class="stores"></div>
-    </li>
     <li class="app" data-ios="https://apps.apple.com/app/id6841907170" data-android="https://play.google.com/store/apps/details?id=com.sapirproductions.tycoon">
       <span class="rank new">חדש</span>
       <a class="banner dl" href="#"><img src="/assets/img/games/tycoon-banner.webp" alt="טייקון ישראלי" width="1024" height="500" loading="lazy"></a>
       <div class="body">
         <img class="icon" src="/assets/img/games/tycoon-icon.png" alt="" width="64" height="64" loading="lazy">
         <div class="info"><h2>טייקון ישראלי</h2><p>משחק הנדל"ן של ישראל: קונים, בונים ומנצחים, אונליין או עם חברים</p></div>
+        <a class="get dl" href="#"></a>
+      </div>
+      <div class="stores"></div>
+    </li>
+    <li class="app" data-ios="https://apps.apple.com/app/id6852046864" data-android="https://play.google.com/store/apps/details?id=com.sapirproductions.tzmarmoret">
+      <span class="rank new">חדש</span>
+      <a class="banner dl" href="#"><img src="/assets/img/games/tzmarmoret-banner.webp" alt="צמרמורת" width="1024" height="500" loading="lazy"></a>
+      <div class="body">
+        <img class="icon" src="/assets/img/games/tzmarmoret-icon.png" alt="" width="64" height="64" loading="lazy">
+        <div class="info"><h2>צמרמורת</h2><p>פורמים כדורי צמר, ממיינים לפי צבע ונרגעים. פאזל תלת ממדי עם אתגר חדש בכל יום</p></div>
         <a class="get dl" href="#"></a>
       </div>
       <div class="stores"></div>
